@@ -166,4 +166,7 @@ Review the destroy plan first. Destruction removes Terraform-managed infrastruct
 
 ## Visual evidence
 
-Add screenshots to `docs/images/` after removing account identifiers and any sensitive data. For example, use a dashboard screenshot and a healthy target-group screenshot. The Mermaid diagram above renders directly in GitHub and serves as the architecture visual.
+<img width="1334" height="606" alt="Screenshot 2026-12-27 165313" src="https://github.com/user-attachments/assets/0877c740-7dc0-4d28-a0e1-b62adb86a201" />
+
+<img width="1347" height="618" alt="Screenshot 2026-12-27 170504" src="https://github.com/user-attachments/assets/1daaaaf6-e437-4003-a7e3-f0e991c23b02" />
+
